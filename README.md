@@ -122,10 +122,9 @@ python real_data.py "Kepler-10" --mission Kepler --quarters 3 4 5
 - **Detrending window ≈ 3× the transit duration.** Too short and the filter eats the transit; too long and star-spot variability leaks through.
 - **Mask transits, then re-detrend.** Otherwise the trend is pulled down inside each transit and the planet looks smaller. Masking cut the median size error to about 2%.
 - **Red-noise-aware SNR.** Correlated noise (granulation, instrument drift) doesn't average down like white noise, so the SNR uses scatter measured over a transit-length window.
-<<<<<<< HEAD
+
 - **Multi-planet re-vetting.** In a multi-planet system, one planet's transit can land where another planet's secondary eclipse would be. Each signal is therefore re-checked with the other planets' transits removed.
-=======
->>>>>>> 8f84f98b83307f5ffaa14536e01b1382c329e631
+
 
 ## Author
 
