@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+matplotlib
+astropy
+batman-package
+lightkurve
+pytest
+setuptools

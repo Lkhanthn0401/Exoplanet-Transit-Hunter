@@ -1,0 +1,25 @@
+type,seed,flagged,verdicts
+no planet,200,False,"[[17.117, 'FALSE POSITIVE', ['odd_even']]]"
+no planet,201,False,[]
+no planet,202,False,[]
+no planet,203,False,"[[16.58, 'FALSE POSITIVE', ['odd_even', 'consistency']]]"
+no planet,204,False,[]
+no planet,205,False,[]
+no planet,206,False,[]
+no planet,207,False,[]
+no planet,208,False,[]
+no planet,209,False,"[[20.476, 'FALSE POSITIVE', ['consistency']]]"
+no planet,210,True,"[[15.048, 'FALSE POSITIVE', ['odd_even']], [18.044, 'PLANET CANDIDATE', []]]"
+no planet,211,False,[]
+eclipsing binary,200,False,"[[1.912, 'FALSE POSITIVE', ['odd_even']]]"
+eclipsing binary,201,False,"[[11.151, 'FALSE POSITIVE', ['secondary']]]"
+eclipsing binary,202,False,"[[1.169, 'FALSE POSITIVE', ['odd_even']]]"
+eclipsing binary,203,True,"[[6.069, 'FALSE POSITIVE', ['secondary']], [24.295, 'PLANET CANDIDATE', []]]"
+eclipsing binary,204,False,"[[2.6, 'FALSE POSITIVE', ['odd_even']]]"
+eclipsing binary,205,False,"[[6.144, 'FALSE POSITIVE', ['secondary']]]"
+eclipsing binary,206,False,"[[0.607, 'FALSE POSITIVE', ['odd_even']], [15.307, 'FALSE POSITIVE', ['odd_even']]]"
+eclipsing binary,207,False,"[[7.963, 'FALSE POSITIVE', ['secondary']]]"
+eclipsing binary,208,False,"[[2.997, 'FALSE POSITIVE', ['odd_even']], [20.431, 'FALSE POSITIVE', ['odd_even']]]"
+eclipsing binary,209,False,"[[8.384, 'FALSE POSITIVE', ['secondary']], [25.51, 'FALSE POSITIVE', ['odd_even']], [16.778, 'FALSE POSITIVE', ['odd_even']]]"
+eclipsing binary,210,False,"[[1.767, 'FALSE POSITIVE', ['odd_even']]]"
+eclipsing binary,211,False,"[[6.709, 'FALSE POSITIVE', ['secondary']]]"

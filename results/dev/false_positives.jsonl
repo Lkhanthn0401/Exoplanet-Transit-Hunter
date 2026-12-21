@@ -1,0 +1,24 @@
+{"type": "no planet", "seed": 0, "flagged": false, "verdicts": []}
+{"type": "no planet", "seed": 1, "flagged": false, "verdicts": [[26.38, "FALSE POSITIVE", ["odd_even", "consistency"]]]}
+{"type": "no planet", "seed": 2, "flagged": false, "verdicts": []}
+{"type": "no planet", "seed": 3, "flagged": false, "verdicts": [[23.534, "FALSE POSITIVE", ["odd_even", "consistency"]]]}
+{"type": "no planet", "seed": 4, "flagged": false, "verdicts": []}
+{"type": "no planet", "seed": 5, "flagged": false, "verdicts": [[16.24, "FALSE POSITIVE", ["odd_even", "consistency"]]]}
+{"type": "no planet", "seed": 6, "flagged": false, "verdicts": [[29.847, "FALSE POSITIVE", ["odd_even", "consistency"]], [18.508, "FALSE POSITIVE", ["odd_even"]]]}
+{"type": "no planet", "seed": 7, "flagged": false, "verdicts": [[28.175, "FALSE POSITIVE", ["odd_even", "consistency"]]]}
+{"type": "no planet", "seed": 8, "flagged": false, "verdicts": []}
+{"type": "no planet", "seed": 9, "flagged": false, "verdicts": [[11.941, "FALSE POSITIVE", ["odd_even", "consistency"]]]}
+{"type": "no planet", "seed": 10, "flagged": false, "verdicts": [[17.397, "FALSE POSITIVE", ["odd_even", "consistency"]]]}
+{"type": "no planet", "seed": 11, "flagged": false, "verdicts": []}
+{"type": "eclipsing binary", "seed": 0, "flagged": false, "verdicts": [[3.617, "FALSE POSITIVE", ["odd_even"]]]}
+{"type": "eclipsing binary", "seed": 1, "flagged": true, "verdicts": [[11.961, "FALSE POSITIVE", ["secondary"]], [15.022, "PLANET CANDIDATE", []]]}
+{"type": "eclipsing binary", "seed": 2, "flagged": false, "verdicts": [[1.268, "FALSE POSITIVE", ["odd_even"]]]}
+{"type": "eclipsing binary", "seed": 3, "flagged": false, "verdicts": [[5.528, "FALSE POSITIVE", ["secondary"]]]}
+{"type": "eclipsing binary", "seed": 4, "flagged": false, "verdicts": [[0.571, "FALSE POSITIVE", ["odd_even"]]]}
+{"type": "eclipsing binary", "seed": 5, "flagged": false, "verdicts": [[10.355, "FALSE POSITIVE", ["secondary"]]]}
+{"type": "eclipsing binary", "seed": 6, "flagged": true, "verdicts": [[2.156, "FALSE POSITIVE", ["odd_even"]], [21.104, "PLANET CANDIDATE", []], [20.884, "PLANET CANDIDATE", []]]}
+{"type": "eclipsing binary", "seed": 7, "flagged": false, "verdicts": [[3.959, "FALSE POSITIVE", ["secondary"]], [26.184, "FALSE POSITIVE", ["odd_even"]]]}
+{"type": "eclipsing binary", "seed": 8, "flagged": false, "verdicts": [[5.152, "FALSE POSITIVE", ["odd_even"]]]}
+{"type": "eclipsing binary", "seed": 9, "flagged": false, "verdicts": [[5.151, "FALSE POSITIVE", ["secondary"]]]}
+{"type": "eclipsing binary", "seed": 10, "flagged": false, "verdicts": [[3.647, "FALSE POSITIVE", ["odd_even"]]]}
+{"type": "eclipsing binary", "seed": 11, "flagged": false, "verdicts": [[11.41, "FALSE POSITIVE", ["secondary"]], [28.177, "FALSE POSITIVE", ["odd_even", "consistency"]]]}
