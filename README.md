@@ -101,12 +101,12 @@ python real_data.py "Kepler-10" --mission Kepler --quarters 3 4 5
 - Circular orbits only. The host star is assumed Sun-like unless you give `--rstar` and `--rho`.
 - Validated planets need follow-up observations (spectroscopy, imaging) that no light-curve pipeline can replace.
 
-## Questions an interviewer might ask
+## Design decisions
 
-- **Why is SNR not enough?** Eclipsing binaries make deep, clean, periodic dips, often stronger than any planet's. Vetting is what separates planets from stars.
-- **Why does the detrending window matter?** If it's too short, the filter eats the transit. If it's too long, star spots leak through. About 3× the transit duration is the usual compromise.
-- **Why mask transits and re-detrend?** Otherwise the trend is pulled down inside each transit, so the planet looks smaller. Masking cut the size error to about 2%.
-- **What is red noise?** Noise that is correlated in time, such as granulation or instrument drift. It doesn't average down like white noise, so the SNR uses noise measured over a transit-length window.
+- **Vetting, not just SNR.** Eclipsing binaries make deep, clean, periodic dips, often stronger than any planet's, so a strong signal alone proves nothing. Seven vetting tests separate planets from stars.
+- **Detrending window ≈ 3× the transit duration.** Too short and the filter eats the transit; too long and star-spot variability leaks through.
+- **Mask transits, then re-detrend.** Otherwise the trend is pulled down inside each transit and the planet looks smaller. Masking cut the median size error to about 2%.
+- **Red-noise-aware SNR.** Correlated noise (granulation, instrument drift) doesn't average down like white noise, so the SNR uses scatter measured over a transit-length window.
 
 ## Author
 
