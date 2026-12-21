@@ -27,10 +27,13 @@ def _scaled_depth(shape, dip, m):
     return ((shape[m] * dip[m]).sum() / w) if w > 0 else np.nan
 
 
-def vet(t, f, fit, rho_star=RHO_SUN, snr_min=7.1):
+def vet(t, f, fit, rho_star=RHO_SUN, snr_min=7.1, other=None):
+    """`other` marks points inside OTHER signals' transits: they are left out of the
+    in-transit, baseline and secondary windows so another planet cannot distort the tests."""
+    other = np.zeros_like(t, bool) if other is None else other
     P, t0, dur = fit["period"], fit["t0"], max(fit["duration_hr"], 0.5)
-    m_in = in_transit(t, P, t0, dur, pad=1.0)
-    m_out = ~in_transit(t, P, t0, dur, pad=2.0)
+    m_in = in_transit(t, P, t0, dur, pad=1.0) & ~other
+    m_out = ~in_transit(t, P, t0, dur, pad=2.0) & ~other
     sig_dur = fit["noise_ppm"] * 1e-6          # noise of one transit-length average, includes red noise
     shape = 1 - transit_flux(t, t0, P, fit["k"], fit["a_rs"], fit["inc"], exp_time=fit.get("exp_time", 29.4 / 1440))
     shape = shape / max(shape.max(), 1e-12)                       # unit-depth template
@@ -51,7 +54,7 @@ def vet(t, f, fit, rho_star=RHO_SUN, snr_min=7.1):
     out["odd_even_ok"] = out["odd_even_sigma"] < 3.0
 
     # secondary eclipse at phase 0.5, same duration
-    m_sec = in_transit(t, P, t0 + P / 2, dur, pad=1.0)
+    m_sec = in_transit(t, P, t0 + P / 2, dur, pad=1.0) & ~other
     if m_sec.sum() > 3:
         d_sec = float(np.mean(dip[m_sec]) - base)
         out["secondary_ppm"], out["secondary_sigma"] = d_sec * 1e6, d_sec / (sig_dur / np.sqrt(n_ev(m_sec)))

@@ -19,6 +19,6 @@
 {"type": "eclipsing binary", "seed": 206, "flagged": false, "verdicts": [[0.607, "FALSE POSITIVE", ["odd_even"]], [15.307, "FALSE POSITIVE", ["odd_even"]]]}
 {"type": "eclipsing binary", "seed": 207, "flagged": false, "verdicts": [[7.963, "FALSE POSITIVE", ["secondary"]]]}
 {"type": "eclipsing binary", "seed": 208, "flagged": false, "verdicts": [[2.997, "FALSE POSITIVE", ["odd_even"]], [20.431, "FALSE POSITIVE", ["odd_even"]]]}
-{"type": "eclipsing binary", "seed": 209, "flagged": false, "verdicts": [[8.384, "FALSE POSITIVE", ["secondary"]], [25.51, "FALSE POSITIVE", ["odd_even"]], [16.778, "FALSE POSITIVE", ["odd_even"]]]}
+{"type": "eclipsing binary", "seed": 209, "flagged": false, "verdicts": [[8.384, "FALSE POSITIVE", ["secondary"]], [25.51, "FALSE POSITIVE", ["odd_even", "consistency"]]]}
 {"type": "eclipsing binary", "seed": 210, "flagged": false, "verdicts": [[1.767, "FALSE POSITIVE", ["odd_even"]]]}
 {"type": "eclipsing binary", "seed": 211, "flagged": false, "verdicts": [[6.709, "FALSE POSITIVE", ["secondary"]]]}

@@ -7,3 +7,5 @@ batman-package
 lightkurve
 pytest
 setuptools
+streamlit
+plotly

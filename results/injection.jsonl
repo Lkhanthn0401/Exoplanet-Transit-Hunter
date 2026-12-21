@@ -36,7 +36,7 @@
 {"period": 10.0, "rp_true": 1.2, "seed": 2, "recovered": false, "rp_fit": null, "snr": null}
 {"period": 10.0, "rp_true": 1.6, "seed": 0, "recovered": true, "rp_fit": 1.6576586679140168, "snr": 13.978667118181185}
 {"period": 10.0, "rp_true": 1.6, "seed": 1, "recovered": true, "rp_fit": 1.802922430478739, "snr": 14.077094096790635}
-{"period": 10.0, "rp_true": 1.6, "seed": 2, "recovered": true, "rp_fit": 1.4921990562497036, "snr": 9.598351795924307}
+{"period": 10.0, "rp_true": 1.6, "seed": 2, "recovered": false, "rp_fit": null, "snr": null}
 {"period": 10.0, "rp_true": 2.0, "seed": 0, "recovered": true, "rp_fit": 1.9657208766562588, "snr": 17.08619323242923}
 {"period": 10.0, "rp_true": 2.0, "seed": 1, "recovered": true, "rp_fit": 2.0277762908691304, "snr": 18.03102518461903}
 {"period": 10.0, "rp_true": 2.0, "seed": 2, "recovered": true, "rp_fit": 2.019940801106533, "snr": 19.465774074484298}
@@ -55,6 +55,6 @@
 {"period": 20.0, "rp_true": 2.0, "seed": 0, "recovered": false, "rp_fit": null, "snr": null}
 {"period": 20.0, "rp_true": 2.0, "seed": 1, "recovered": false, "rp_fit": null, "snr": null}
 {"period": 20.0, "rp_true": 2.0, "seed": 2, "recovered": true, "rp_fit": 2.0564147685719507, "snr": 15.794135427761828}
-{"period": 20.0, "rp_true": 3.0, "seed": 0, "recovered": true, "rp_fit": 3.043648776318771, "snr": 33.044771417549406}
+{"period": 20.0, "rp_true": 3.0, "seed": 0, "recovered": false, "rp_fit": null, "snr": null}
 {"period": 20.0, "rp_true": 3.0, "seed": 1, "recovered": true, "rp_fit": 3.0340513829857216, "snr": 38.854924457983564}
 {"period": 20.0, "rp_true": 3.0, "seed": 2, "recovered": true, "rp_fit": 2.992232437617577, "snr": 29.75454831320189}
